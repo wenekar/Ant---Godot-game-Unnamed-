@@ -1,0 +1,10 @@
+get_vector already returns a normalized vector, see:
+  The vector has its length limited to 1 and has a circular deadzone source: https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-get-vector
+you already have an inputVector variable, why do you call Input.get_vector twice?
+
+
+to display a different scene in the current scene, using a CanvasLayer is the most terrible approach.
+CanvasLayer creates its own camera that it then renders, so anything inside of that canvaslayer gets rendered on top of whatever is already being rendered in the scene
+so if you have a player character and you place a CanvasLayer and put Sprite2D on it, it will render over the player, in view space, which means that if player moves and camera follows the player, CanvasLayer does not care, it'll render pixel on coords 400,400 on window 400,400
+
+

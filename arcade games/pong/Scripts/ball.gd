@@ -16,7 +16,7 @@ func _physics_process(delta: float) -> void:
 
 # Serve toward -1 (left) or +1 (right)
 func serve(towards: int) -> void:
-	global_position = get_parent().get_viewport_rect().size / 2
+	position = Vector2.ZERO
 	speed = base_speed
 	var y := randf_range(-0.6, 0.6)
 	direction = Vector2(towards, y).normalized()

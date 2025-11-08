@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3 uid="uid://b46uj2ht0kqaj"]
+
+[ext_resource type="Texture2D" uid="uid://mdyla008tgc3" path="res://concept map.png" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://cmrs4hgxgcb4h" path="res://arcade games/pong/Scenes/pong_world.tscn" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://c3ldi2a1cdlm5" path="res://main/Scenes/Players.Enemies/player.tscn" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://wwlif17lmvog" path="res://arcade_view.gd" id="3_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://1n3sadtuoqpl" path="res://1.webp" id="4_0hol4"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ConceptMap" type="Sprite2D" parent="."]
+position = Vector2(1348, 681)
+texture = ExtResource("1_0e48y")
+
+[node name="player" parent="." instance=ExtResource("2_0e48y")]
+unique_name_in_owner = true
+z_as_relative = false
+position = Vector2(1517, 748)
+
+[node name="ArcadeView" type="Node2D" parent="."]
+unique_name_in_owner = true
+process_mode = 4
+position = Vector2(2186, -1192)
+script = ExtResource("3_q6r6c")
+
+[node name="Background" type="TextureRect" parent="ArcadeView"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1763.0
+offset_top = -1147.0
+offset_right = 1769.0
+offset_bottom = 1147.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_0hol4")
+
+[node name="Label" type="Label" parent="ArcadeView"]
+offset_left = -373.0
+offset_top = -959.0
+offset_right = 386.0
+offset_bottom = -827.0
+theme_override_font_sizes/font_size = 96
+text = "Pong world time"
+
+[node name="pong_world" parent="ArcadeView" instance=ExtResource("1_wtcfe")]
+
+[node name="GameCamera" type="Camera2D" parent="ArcadeView"]
+zoom = Vector2(0.395, 0.395)

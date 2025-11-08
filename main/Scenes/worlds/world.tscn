@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c4gjlo8pqmgrp" path="res://main/Scenes/Players.Enemies/customer.tscn" id="1_708qw"]
 [ext_resource type="PackedScene" uid="uid://c3ldi2a1cdlm5" path="res://main/Scenes/Players.Enemies/player.tscn" id="2_tn8n3"]
 [ext_resource type="PackedScene" uid="uid://bapf6mi820evj" path="res://main/Scenes/Games/pong_game.tscn" id="3_c0bss"]
-[ext_resource type="PackedScene" uid="uid://xwcj02wqmxt5" path="res://main/Scenes/Worlds/map_elements/temp_wall.tscn" id="4_0ijf7"]
+[ext_resource type="PackedScene" uid="uid://xwcj02wqmxt5" path="res://main/Scenes/worlds/map_elements/temp_wall.tscn" id="4_0ijf7"]
 
 [node name="world" type="Node2D"]
 
